@@ -1,7 +1,7 @@
 import csv
 
 file_name = "matplotlib demos/demo_data.csv"
-time_seconds = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+time_seconds = [4,4,4,4,4,4,4,4,4]
 altitude_meters = [0, 5, 22, 51, 95, 148, 210, 280, 355, 400]
 speed_meters_per_sec = [0, 12, 25, 38, 50, 61, 70, 78, 85, 90]
 

@@ -9,7 +9,7 @@ import datetime
 
 bob_junior = 1
 
-import A320 as plane
+import F16 as plane
 
 # --- setup ---
 pygame.init()
